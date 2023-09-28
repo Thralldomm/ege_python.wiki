@@ -4,7 +4,7 @@ There are two main methods in itertools
 * **product** - all combinations
 * **permutation** - all combinations, but no repeats
 
-#### Plan:
+#### Plan
 1. Create an alphabet (a string, from which the combinations will be formed)
 2. Choose either _product_ or _permutations_ method depending on the task
 3. Store the result of the function in a list (dont forget to convert types)
