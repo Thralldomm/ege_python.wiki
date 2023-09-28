@@ -1,3 +1,17 @@
+**import itertools**
+
+There are two main methods in itertools
+* **product** - all combinations
+* **permutation** - all combinations, but no repeats
+
+#### Plan:
+1. Create an alphabet (a string, from which the combinations will be formed)
+2. Choose either _product_ or _permutations_ method depending on the task
+3. Store the result of the function in a list (dont forget to convert types)
+4. Alter the list according to your task
+
+
+## Product
 
 * Сколько слов длины 5, начинающихся с гласной буквы, можно составить из букв Е, Г, Э? Каждая буква может входить в слово несколько раз. Слова не обязательно должны быть осмысленными словами русского языка.
 
@@ -92,7 +106,10 @@ print(s)
 ```
 
 
+***
 
+
+## Permutations
 * Герасим составляет 7-буквенные коды из букв Г, Е, Р, А, С, И, М. Каждую букву нужно использовать ровно 1 раз, при этом нельзя ставить подряд две гласные или две согласные. Сколько различных кодов может составить Герасим?
 
 ```
@@ -145,7 +162,3 @@ for a in sp:
 print(sum)
 
 ```
-
-
-
-
